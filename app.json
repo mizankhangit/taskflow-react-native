@@ -1,33 +1,42 @@
 {
   "expo": {
-    "name": "taskflow",
+    "name": "TaskFlow",
     "slug": "taskflow",
-    "scheme": "taskflow",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "scheme": "taskflow",
     "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+
     "ios": {
+      "bundleIdentifier": "com.mizan.taskflow",
       "supportsTablet": true
     },
+
     "android": {
+      "package": "com.mizan.taskflow",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      },
-      "predictiveBackGestureEnabled": false
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#6558D9"
+      }
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    },
+
     "plugins": [
-      "expo-font",
       "expo-router",
-      "expo-status-bar",
-      "expo-notifications"
+      "expo-notifications",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 160,
+          "backgroundColor": "#F7F8FC",
+          "dark": {
+            "backgroundColor": "#111827"
+          }
+        }
+      ]
     ],
+
     "experiments": {
       "typedRoutes": true
     }
